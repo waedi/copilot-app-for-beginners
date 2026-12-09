@@ -22,6 +22,7 @@ export function getReadingStats(books: Book[]) {
 export function ReadingStats({ books }: ReadingStatsProps) {
   const stats = getReadingStats(books);
 
+  
   return (
     <section className="stats-panel" aria-label="Reading stats">
       <dl className="stats">
