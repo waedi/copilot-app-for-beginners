@@ -117,6 +117,13 @@ select {
   font-weight: 700;
 }
 
+.filters label > span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .filters input,
 .filters select {
   width: 100%;
