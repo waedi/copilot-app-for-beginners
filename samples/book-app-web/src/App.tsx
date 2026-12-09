@@ -82,8 +82,8 @@ export default function App() {
           </div>
         ) : (
           <div className="empty-state" role="status">
-            <h2>No books found</h2>
-            <p>Adjust your filters and try again.</p>
+            <h2>No matching books found</h2>
+            <p>You can change the search term, genre, or reading status to find books.</p>
           </div>
         )}
       </section>
